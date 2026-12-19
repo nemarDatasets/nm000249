@@ -16,13 +16,10 @@
 	"trial_type": {
 		"Description": "The type, category, or name of the event.",
 		"HED": {
-			"trajectory_start": "Experiment-structure, (Label/trajectory_start)",
-			"waypoint_miss": "Experiment-structure, (Label/waypoint_miss)",
-			"waypoint_hit": "Experiment-structure, (Label/waypoint_hit)",
-			"trajectory_end": "Experiment-structure, (Label/trajectory_end)"
+			"trajectory_start": "Experiment-structure, (Label/trajectory_start)"
 		}
 	},
-	"Description": "Event annotations for imagery task (trajectory_end, trajectory_start, waypoint_hit, waypoint_miss).",
+	"Description": "Event annotations for imagery task (trajectory_start).",
 	"StimulusPresentation": {
 		"screen_size": "twenty-inch screen",
 		"screen_resolution": "1680x1050",
