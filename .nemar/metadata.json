@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BNCI 2022-001 EEG Correlates of Difficulty Level dataset",
-  "description": "EEG recordings from 13 healthy participants who piloted a simulated drone through circular waypoints at varying difficulty levels using a joystick. The dataset includes an offline session with a v-shaped difficulty design and two online sessions in which subjective difficulty was decoded from EEG to support closed-loop adaptation of task difficulty. Data were recorded with a 64-channel Biosemi ActiveTwo system and are provided preprocessed in BIDS format via the MOABB collection (BNCI 2022-001).",
-  "methods_description": "64-channel EEG (Biosemi ActiveTwo, 10-10 montage, plus 3 EOG channels) was recorded at 2048 Hz and downsampled to 256 Hz. Preprocessing comprised 1-40 Hz Butterworth bandpass filtering, SPHARA spatial low-pass filtering, common-average referencing, ICA-based EOG removal, and amplitude-threshold artifact rejection. Participants completed an offline session of 32 trajectories with constant difficulty, followed by online sessions of 12 trajectories per condition in which difficulty was adapted using an EEG decoder (LDA or elastic-net GLM on log-PSD features) or by the subject.",
+  "description": "EEG recordings from 13 healthy participants who piloted a simulated drone through circular waypoints at varying difficulty levels using a joystick. The dataset includes an offline session and two online sessions, and supports decoding subjective difficulty from EEG to drive closed-loop adaptation of task difficulty in visuomotor learning. Data were recorded with a 64-channel Biosemi ActiveTwo system and are provided preprocessed.",
+  "methods_description": "64-channel EEG (10-10 montage, Biosemi ActiveTwo) plus 3 EOG channels were recorded and downsampled from 2048 Hz to 256 Hz. Preprocessing comprised 1-40 Hz bandpass filtering, SPHARA spatial low-pass filtering, common-average re-referencing, ICA-based EOG artifact removal, and amplitude-threshold artifact rejection. In the offline session, 32 trajectories of constant difficulty were flown (v-shaped design from level 16 to 1 and back). Online sessions comprised 12 trajectories per condition, with decoders built from PSD features using LDA or elastic-net generalized linear models.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,7 +22,11 @@
       "term": "EEG"
     },
     {
-      "term": "task difficulty decoding"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "difficulty level decoding"
     },
     {
       "term": "closed-loop adaptation"
@@ -34,13 +38,13 @@
       "term": "workload"
     },
     {
-      "term": "brain-machine interface"
-    },
-    {
       "term": "visuomotor learning"
     },
     {
       "term": "challenge point"
+    },
+    {
+      "term": "brain-machine interface"
     }
   ],
   "related_identifiers": [
@@ -57,7 +61,7 @@
     {
       "identifier": "10.1109/TAFFC.2021.3059688",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://nemar.org/dataset/nm000249",
@@ -76,16 +80,18 @@
     "eeg"
   ],
   "sizes": [
-    "9.40 GB (27 files)"
+    "12.96 GB (53 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".json",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "bb647de53b61fda8fc04180e540e32002fd71069f826cbeab080f27f89b05ef6"
+  "source_hash": "c8cc1c53cf12df198e4d621b8d7548a0d772621a8b4f02a330f3168d7f31f6a3"
 }
